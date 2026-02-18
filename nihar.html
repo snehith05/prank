@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Video Access</title>
+    <style>
+        body {
+            background-color: #0f0f0f; /* Dark YouTube-style background */
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .video-container {
+            position: relative;
+            width: 80%;
+            max-width: 700px;
+            aspect-ratio: 16 / 9;
+            background-color: black;
+            border: 1px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .friend-photo {
+            width: 100%;
+            filter: blur(8px) brightness(0.5); /* Makes it look like a blurred video preview */
+        }
+
+        .overlay {
+            position: absolute;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #cc0000;
+        }
+
+        h2 {
+            color: #ff4444;
+            margin-top: 0;
+        }
+
+        button {
+            background-color: #cc0000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 2px;
+            text-transform: uppercase;
+        }
+
+        button:hover {
+            background-color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <img src="frnd.jpg" alt="Video Preview" class="friend-photo">
+        
+        <div class="overlay">
+            <h2>PRIVATE CONTENT</h2>
+            <p>This video is for <strong>Premium Members</strong> only.</p>
+            <button onclick="alert('Access Denied: You are not a registered member!')">Join Membership</button>
+        </div>
+    </div>
+
+    <p style="margin-top: 20px; color: #aaa;">www.nihar_vedio.com/exclusive-access-09823</p>
+
+</body>
+</html>
